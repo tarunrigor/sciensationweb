@@ -1,10 +1,11 @@
 import { Navbar } from '@/src/components/Navbar';
 import { Hero } from '@/src/components/Hero';
-import { Format } from '@/src/components/Format';
-import { ThinkingModes } from '@/src/components/ThinkingModes';
-import { Heritage } from '@/src/components/Heritage';
-import { Grid } from '@/src/components/Grid';
-import { Cta } from '@/src/components/Cta';
+import { WhyNow } from '@/src/components/WhyNow';
+import { Rule } from '@/src/components/Rule';
+import { Coach } from '@/src/components/Coach';
+import { Judges } from '@/src/components/Judges';
+import { Voices } from '@/src/components/Voices';
+import { Trial } from '@/src/components/Trial';
 import { Footer } from '@/src/components/Footer';
 
 export default function App() {
@@ -14,11 +15,12 @@ export default function App() {
 
       <main>
         <Hero />
-        <Heritage />
-        <Grid />
-        <Format />
-        <ThinkingModes />
-        <Cta />
+        <Judges />
+        <WhyNow />
+        <Rule />
+        <Coach />
+        <Voices />
+        <Trial />
       </main>
 
       <Footer />
