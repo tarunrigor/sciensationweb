@@ -13,7 +13,7 @@ const cells = [
 
 export const Rule = () => (
   <Section tone="cream">
-    <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+    <div className="grid lg:grid-cols-2 gap-8 sm:gap-12 lg:gap-16 items-center">
       <div>
         <Eyebrow>The scoring rule</Eyebrow>
         <Statement>An interesting wrong answer scores <span className={blue}>higher</span> than a correct one.</Statement>
@@ -21,11 +21,11 @@ export const Rule = () => (
       <VideoCard id="C72ZHShocfU" caption="A group of children building one idea together" />
     </div>
 
-    <div className="mt-20 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+    <div className="mt-12 sm:mt-20 grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
       {cells.map((c) => (
-        <div key={c.k} className="rounded-xl bg-white border border-[#E8E4E0] p-6">
-          <p className="font-mono text-[10px] font-bold uppercase tracking-[0.25em] text-[#0033CC]">{c.k}</p>
-          <p className="mt-3 text-[16px] text-[#1A1A1A] leading-snug">{c.v}</p>
+        <div key={c.k} className="rounded-xl bg-white border border-[#E8E4E0] p-4 sm:p-6">
+          <p className="font-mono text-[10px] font-bold uppercase tracking-[0.15em] sm:tracking-[0.25em] text-[#0033CC]">{c.k}</p>
+          <p className="mt-2 sm:mt-3 text-[14px] sm:text-[16px] text-[#1A1A1A] leading-snug">{c.v}</p>
         </div>
       ))}
     </div>

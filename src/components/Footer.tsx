@@ -30,17 +30,17 @@ const Col = ({ title, items }: { title: string; items: typeof connect }) => (
 );
 
 export const Footer = () => (
-  <footer className="bg-[#0A0A0F] text-white pt-20 pb-10">
+  <footer className="bg-[#0A0A0F] text-white pt-14 sm:pt-20 pb-10">
     <div className={container}>
-      <div className="grid md:grid-cols-[1.4fr_1fr_1fr] gap-12">
-        <div>
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-[1.4fr_1fr_1fr] gap-10 md:gap-12">
+        <div className="sm:col-span-2 md:col-span-1">
           <LogoLight className="h-10" />
           <p className="mt-6 text-sm text-white/50 leading-relaxed max-w-xs">Socratic Club for gifted children. Run by DeepThought CultureTech Ventures since 2011.</p>
         </div>
         <Col title="Connect" items={connect} />
         <Col title="Socials" items={socials} />
       </div>
-      <p className="mt-16 pt-8 border-t border-white/10 font-mono text-[10px] uppercase tracking-[0.25em] text-white/35">© 2026 DeepThought CultureTech Ventures Pvt Ltd.</p>
+      <p className="mt-12 sm:mt-16 pt-8 border-t border-white/10 font-mono text-[10px] uppercase tracking-[0.25em] text-white/35">© 2026 DeepThought CultureTech Ventures Pvt Ltd.</p>
     </div>
   </footer>
 );

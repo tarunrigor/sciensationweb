@@ -26,7 +26,7 @@ export const VideoCard = ({ id, caption, thumb = 'sddefault' }: { id: string; ca
         </button>
       )}
     </div>
-    <figcaption className="mt-4 font-mono text-[10px] uppercase tracking-[0.18em] opacity-55 leading-relaxed">{caption}</figcaption>
+    <figcaption className="mt-3 sm:mt-4 font-mono text-[10px] uppercase tracking-[0.1em] sm:tracking-[0.18em] opacity-55 leading-relaxed">{caption}</figcaption>
     </figure>
   );
 };

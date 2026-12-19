@@ -57,7 +57,7 @@ const judges = [
 ];
 
 const codes: Record<string, string> = { India: 'in', USA: 'us', England: 'gb-eng', Finland: 'fi', Belgium: 'be', Kenya: 'ke', Spain: 'es', Canada: 'ca' };
-const flag = (c: string) => `https://flagcdn.com/w40/${codes[c] ?? 'un'}.png`;
+const flag = (c: string) => `/images/flags/${codes[c] ?? 'in'}.png`; /* self-hosted copies of flagcdn w40 */
 const initials = (n: string) => {
   const p = n.replace(/^(Dr|Prof)\.\s*/i, '').split(' ');
   return (p[0]?.[0] ?? '') + (p[p.length - 1]?.[0] ?? '');
@@ -67,7 +67,7 @@ const Person = ({ j }: { j: typeof judges[number] }) => {
   const [err, setErr] = useState(false);
   return (
     <div className="group flex flex-col items-center text-center">
-      <div className="w-20 h-20 rounded-full overflow-hidden border-2 border-[#0033CC]/15 group-hover:border-[#0033CC]/40 transition-colors bg-[#0033CC]/10 flex items-center justify-center">
+      <div className="w-[72px] h-[72px] sm:w-20 sm:h-20 rounded-full overflow-hidden border-2 border-[#0033CC]/15 group-hover:border-[#0033CC]/40 transition-colors bg-[#0033CC]/10 flex items-center justify-center">
         {err ? (
           <span className="text-lg font-mono font-bold text-[#0033CC]/50">{initials(j.name)}</span>
         ) : (
@@ -77,7 +77,7 @@ const Person = ({ j }: { j: typeof judges[number] }) => {
       <p className="mt-3 text-[13px] font-bold text-[#1A1A1A] leading-tight">{j.name}</p>
       <p className="mt-1 text-[11px] text-[#4A4A4A] leading-snug max-w-[170px]">{j.title}</p>
       <div className="mt-2 flex flex-col items-center gap-1">
-        <img src={flag(j.country)} alt={j.country} title={j.country} className="w-5 h-auto rounded-[2px]" />
+        <img src={flag(j.country)} alt={j.country} title={j.country} className="w-5 h-[14px] object-cover rounded-[2px]" />
         <span className="font-mono text-[10px] text-[#0033CC]/60">{j.year}</span>
       </div>
     </div>
@@ -94,11 +94,11 @@ export const Judges = () => {
       <Eyebrow>Jurors</Eyebrow>
       <H2 className="max-w-4xl">Who our children have been in dialogue with, <span className={blue}>since 2011</span>.</H2>
 
-      <div className="mt-14 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-x-6 gap-y-10">
+      <div className="mt-10 sm:mt-14 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-x-4 sm:gap-x-6 gap-y-8 sm:gap-y-10">
         {shown.map((j) => <Person key={j.name} j={j} />)}
       </div>
 
-      <div className="mt-12 text-center">
+      <div className="mt-10 sm:mt-12 text-center">
         <button
           onClick={() => setAll(!all)}
           className="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-[#0033CC]/70 hover:text-[#0033CC] transition-colors cursor-pointer"
